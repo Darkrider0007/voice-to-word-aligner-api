@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+
+whisperx
+ctranslate2==4.6.1
+
+pandas
+numpy
+scipy
+soundfile
+librosa
+
+pyannote-audio
